@@ -71,23 +71,23 @@ const TodoItem: React.FC<Props> = ({ hasDoneIcon = true, index, todo, todos, set
               edit ?
                 <input
                   autoFocus
-                  className='text-black px-1 py-2 flex-1 outline-none rounded-md'
+                  className='text-blue-400 font-extrabold px-1 py-2 flex-1 outline-none rounded-md'
                   type='text'
                   ref={inputRef}
                   value={editName}
                   onChange={handleEditNameChange} />
                 :
-                <span className='flex-1'>{todo.name}</span>
+                <span className='flex-1 text-black'>{todo.name}</span>
             }
             <div className='flex gap-1'>
-              <span className='ml-[10px] text-[25px] cursor-pointer' onClick={handleEdit}>
+              <span className='ml-[10px] text-[25px] text-black cursor-pointer' onClick={handleEdit}>
                 <AiFillEdit />
               </span>
-              <span className='ml-[10px] text-[25px] cursor-pointer' onClick={handleDelete}>
+              <span className='ml-[10px] text-[25px] text-black cursor-pointer' onClick={handleDelete}>
                 <AiFillDelete />
               </span>
               {hasDoneIcon &&
-                <span className='ml-[10px] text-[25px] cursor-pointer' onClick={handleDone}>
+                <span className='ml-[10px] text-[25px] text-black cursor-pointer' onClick={handleDone}>
                   <MdDone />
                 </span>
               }
